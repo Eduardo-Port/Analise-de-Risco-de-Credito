@@ -17,7 +17,7 @@ Aplicação de cores condicionais (Laranja/Azul) para destacar automaticamente i
 
 ## Como Acessar
 Acesse o link para visualizar e interagir com o Dashboard!
-(Clique aqui para acessar o Dashboard)[https://app.powerbi.com/view?r=eyJrIjoiZTA3N2U2ODMtYTA2OS00YzM3LWEyNmUtODAxNmIwMjA0MjY1IiwidCI6IjE2OGQ0MTM3LWQ2ZjYtNDVmOC1hYWE3LWQxYTcwMjMzMDk1ZSIsImMiOjR9]
+[Clique aqui para acessar o Dashboard](https://app.powerbi.com/view?r=eyJrIjoiZTA3N2U2ODMtYTA2OS00YzM3LWEyNmUtODAxNmIwMjA0MjY1IiwidCI6IjE2OGQ0MTM3LWQ2ZjYtNDVmOC1hYWE3LWQxYTcwMjMzMDk1ZSIsImMiOjR9)
 
 ## Preview
 <img width="1053" height="1061" alt="image" src="https://github.com/user-attachments/assets/acc97e98-9789-48e2-85be-0164f040e291" />
